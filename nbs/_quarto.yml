@@ -1,9 +1,13 @@
 project:
   type: website
+  resources: [colab-badge.svg]
 
 format:
   html:
-    theme: darkly     # dark theme of your choice
+    include-after-body: colab-header.html
+    theme:
+      light: flatly
+      dark: darkly
     css: styles.css
     toc: true
 
@@ -49,26 +53,43 @@ website:
         href: index.ipynb
       - section: "🧠 Transformers"
         contents:
-          - 01_LLMForwardPass.ipynb
-          - 05_GPTDecoder.ipynb
-          - 06_MultiModal.ipynb
+          - text: "How LLMs Generate Text"
+            href: 01_LLMForwardPass.ipynb
+          - text: "Building a Text-Only Nano-GPT"
+            href: 05_GPTDecoder.ipynb
+          - text: "Building a Multimodal Nano-GPT"
+            href: 06_MultiModal.ipynb
       - section: "🔧 Fine-Tuning"
         contents:
-          - 02_LoRAPytorch.ipynb
-          - 03_DAFTSFT.ipynb
-          - 07_DistilationWeightInit.ipynb
-          - 11_llm-arithmetic-experiments.ipynb
-          - 12_sft-from-scratch.ipynb
-          - 13_grpo-reward-design.ipynb
+          - text: "LoRA Explained"
+            href: 02_LoRAPytorch.ipynb
+          - text: "Domain Adaptation with LoRA"
+            href: 03_DAFTSFT.ipynb
+          - text: "Distilling Qwen2.5-Coder"
+            href: 07_DistilationWeightInit.ipynb
+          - text: "Small LLMs Can’t Add—But They Can Learn to Ask"
+            href: 11_llm-arithmetic-experiments.ipynb
+          - text: "SFT from First Principles"
+            href: 12_sft-from-scratch.ipynb
+          - text: "Binary Beats Tiered: GRPO Reward Design"
+            href: 13_grpo-reward-design.ipynb
       - section: "🤖 Agents"
         contents:
-          - 08_AgentFromFirstPrinciple.ipynb
-          - 09_KhazadDum.ipynb
-          - 14_ReadyAPI_migration.ipynb
-          - 15_FunSearchFromScratch.ipynb
+          - text: "Agents from First Principles"
+            href: 08_AgentFromFirstPrinciple.ipynb
+          - text: "Khazad Dum: Text-to-SQL Agent"
+            href: 09_KhazadDum.ipynb
+          - text: "Migrating ReadyAPI Tests to Robot Framework"
+            href: 14_ReadyAPI_migration.ipynb
+          - text: "FunSearch from Scratch"
+            href: 15_FunSearchFromScratch.ipynb
+          - text: "Can Qwen3-0.6B Catch Its Own Math Mistakes?"
+            href: 16_Qwen3Math500Eval.ipynb
       - section: "📚 Fundamentals"
         contents:
-          - 04_PythonWalkThrough.ipynb
-          - 10_BenchmarkingTOkenizer4Odia.ipynb
+          - text: "Python for Programmers"
+            href: 04_PythonWalkThrough.ipynb
+          - text: "Benchmarking LLM Tokenizers for Odia"
+            href: 10_BenchmarkingTOkenizer4Odia.ipynb
 
 metadata-files: [nbdev.yml]

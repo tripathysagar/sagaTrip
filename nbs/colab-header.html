@@ -1,0 +1,11 @@
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const date = document.querySelector(".quarto-title-meta-contents .date");
+  const badge = document.querySelector("main a:has(img[src$='colab-badge.svg'])");
+  if (!date || !badge) return;
+  const oldParent = badge.parentElement;
+  date.parentElement.appendChild(badge);
+  badge.classList.add("header-colab-badge");
+  if (oldParent && oldParent.tagName === "P" && !oldParent.textContent.trim() && !oldParent.children.length) oldParent.remove();
+});
+</script>

@@ -35,3 +35,37 @@ div.description {
   font-size: 135%;
   opacity: 70%;
 }
+
+/* publication-date-calendar */
+.quarto-title-meta-contents .date::before {
+  content: "📅 ";
+}
+
+/* hide-publication-label */
+.quarto-title-meta > div:has(> .quarto-title-meta-contents .date) > .quarto-title-meta-heading {
+  display: none;
+}
+
+.quarto-title-meta-contents:has(.date) {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.quarto-title-meta-contents .date {
+  margin: 0;
+}
+.header-colab-badge img {
+  display: block;
+  width: 142px;
+  height: 28px;
+}
+
+.quarto-title-meta:has(.header-colab-badge) > div:has(.date) {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+.header-colab-badge {
+  margin-left: auto;
+}
